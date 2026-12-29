@@ -1,0 +1,6 @@
+{
+  "name": "CrumbLedger",
+  "description": "Track bakery income, expenses, profit margins, budgets, and monthly cashflow in one clean financial workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
